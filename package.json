@@ -1,0 +1,28 @@
+{
+  "name": "ms-kb",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A caring, well-sourced multiple sclerosis (MS) knowledge base — educational research synthesis drawn from reputable public sources.",
+  "type": "module",
+  "scripts": {
+    "validate": "tsx scripts/validate.mts",
+    "build:sources": "tsx scripts/build-sources.mts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "multiple-sclerosis",
+    "ms",
+    "demyelination",
+    "neuroimmunology",
+    "disease-modifying-therapy",
+    "knowledge-base",
+    "health",
+    "educational"
+  ],
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
